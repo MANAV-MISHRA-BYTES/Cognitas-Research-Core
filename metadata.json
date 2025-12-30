@@ -1,0 +1,5 @@
+{
+  "name": "COGNITAS Research Core",
+  "description": "An advanced Academic Intelligence Engine powered by Gemini 3. It ingests research papers, audits methodology, and visually maps scientific knowledge structures.",
+  "requestFramePermissions": []
+}
